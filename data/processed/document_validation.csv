@@ -1,0 +1,35 @@
+﻿page_id;document_id;word_count;page_type;indexing_status;text_verified;technical_codes_verified;numeric_values_verified;tables_verified;safety_verified;validation_decision;validation_date;comments
+DOC01_P400;DOC01;23;chapter_introduction;navigation_only;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;navigation_only;;
+DOC01_P401;DOC01;326;technical_content;pending_validation;PASS;PASS;PASS;PASS;PASS;approved;2026-12-16;Contenu conforme. Espaces excessifs a normaliser.
+DOC01_P402;DOC01;432;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_review;2026-12-16;Contenu textuel conserve. Structure des tableaux a ameliorer et codes techniques a confirmer.
+DOC01_P403;DOC01;331;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P404;DOC01;270;technical_content;pending_validation;PASS;PASS;PASS;PASS;NOT_APPLICABLE;approved;2026-12-16;Contenu conforme. Codes techniques conserves. Espaces excessifs a normaliser.
+DOC01_P405;DOC01;276;technical_content;pending_validation;PASS;PASS;NOT_APPLICABLE;PASS;NOT_APPLICABLE;approved;2026-12-16;
+DOC01_P406;DOC01;220;technical_content;pending_validation;PASS;PASS;NOT_APPLICABLE;PASS;NOT_APPLICABLE;approved;2026-12-16;Les quatre codes (CSF, DLF, EEF1, EEF2), leurs causes et leurs solutions sont conservés. Seuls les espacements et la présentation des tableaux restent à améliorer.
+DOC01_P407;DOC01;244;technical_content;pending_validation;PASS;PASS;NOT_APPLICABLE;PASS;NOT_APPLICABLE;approved;2026-12-16;Les codes EPF1, EPF2, FBE et FBES ainsi que leurs causes et solutions sont conservés. Seuls les espacements et la casse de certains codes restent à normaliser.
+DOC01_P408;DOC01;257;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P409;DOC01;226;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P410;DOC01;209;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P411;DOC01;256;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P412;DOC01;291;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P413;DOC01;210;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P414;DOC01;356;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P415;DOC01;252;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P416;DOC01;346;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P417;DOC01;278;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P418;DOC01;370;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P419;DOC01;293;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P420;DOC01;364;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P421;DOC01;277;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC01_P422;DOC01;269;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC02_P189;DOC02;29;chapter_introduction;navigation_only;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;navigation_only;;
+DOC02_P190;DOC02;214;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC02_P191;DOC02;255;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC02_P192;DOC02;236;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC02_P193;DOC02;126;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC02_P194;DOC02;34;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC03_P001;DOC03;756;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC03_P002;DOC03;274;technical_content;pending_review;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_review;;
+DOC03_P003;DOC03;389;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC03_P004;DOC03;84;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;
+DOC04_P104;DOC04;253;technical_content;pending_validation;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;NOT_CHECKED;pending_validation;;

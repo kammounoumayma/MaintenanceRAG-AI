@@ -1,0 +1,48 @@
+
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Secrets Streamlit
+.streamlit/secrets.toml
+
+# Configuration locale des IDE
+.vscode/
+.idea/
+
+# Documents PDF originaux
+data/raw/*.pdf
+
+# Donnees generees
+data/processed/*
+!data/processed/document_validation.csv
+data/chunks/
+
+# Base vectorielle
+vector_store/
+
+# Resultats contenant des extraits documentaires
+data/evaluation/
+
+# Cache des tests
+.pytest_cache/
+
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
+# Captures documentaires locales
+screenshots/

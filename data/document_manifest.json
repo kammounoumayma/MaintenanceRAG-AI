@@ -1,0 +1,66 @@
+
+{
+  "project": "MaintenanceRAG AI",
+  "domain": "Maintenance industrielle",
+  "equipment": "Altivar Machine ATV320",
+  "manufacturer": "Schneider Electric",
+  "language": "fr",
+  "documents": [
+    {
+      "document_id": "DOC01",
+      "filename": "ATV320_programming_manual_FR.pdf",
+      "title": "Guide de programmation ATV320",
+      "reference": "NVE41296_05",
+      "source_url": "https://www.se.com/be/fr/download/document/NVE41296/",
+      "publication_date": "2024-07",
+      "category": "Maintenance corrective",
+      "total_pages": 460,
+      "selected_pages": {
+        "start": 400,
+        "end": 422
+      }
+    },
+    {
+      "document_id": "DOC02",
+      "filename": "ATV320_installation_manual_FR.pdf",
+      "title": "Guide d'installation ATV320",
+      "reference": "NVE41290.09",
+      "source_url": "https://www.se.com/be/fr/download/document/NVE41290/",
+      "publication_date": "2025-04",
+      "category": "Maintenance preventive",
+      "total_pages": 198,
+      "selected_pages": {
+        "start": 189,
+        "end": 194
+      }
+    },
+    {
+      "document_id": "DOC03",
+      "filename": "ATV320_quick_start_guide_FR.pdf",
+      "title": "Guide de demarrage rapide ATV320",
+      "reference": "NVE2177104",
+      "source_url": "https://www.se.com/fr/fr/download/document/NVE21771/",
+      "publication_date": "2020-01",
+      "category": "Configuration et demarrage",
+      "total_pages": 4,
+      "selected_pages": {
+        "start": 1,
+        "end": 4
+      }
+    },
+    {
+      "document_id": "DOC04",
+      "filename": "ATV320_safety_manual_FR.pdf",
+      "title": "Manuel des fonctions de securite",
+      "reference": "NVE50468.03",
+      "source_url": "https://www.se.com/fr/fr/download/document/NVE50468/",
+      "publication_date": "2019-04",
+      "category": "Securite industrielle",
+      "total_pages": 106,
+      "selected_pages": {
+        "start": 104,
+        "end": 104
+      }
+    }
+  ]
+}
